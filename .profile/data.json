@@ -1,0 +1,203 @@
+{
+ "key": "5fb0db79",
+ "stars": 0,
+ "contributions": 198,
+ "repos": 6,
+ "followers": 1,
+ "languages": [
+  [
+   "Java",
+   133482
+  ],
+  [
+   "HTML",
+   104726
+  ],
+  [
+   "PLpgSQL",
+   89841
+  ],
+  [
+   "TypeScript",
+   69971
+  ],
+  [
+   "JavaScript",
+   62418
+  ],
+  [
+   "CSS",
+   35393
+  ],
+  [
+   "TeX",
+   31028
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 31,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 6
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "altxno",
+   "url": "https://github.com/altxno/altxno",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "stock-crud-javascript",
+   "url": "https://github.com/altxno/stock-crud-javascript",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "inventory-crud-java",
+   "url": "https://github.com/altxno/inventory-crud-java",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "sandbox",
+   "url": "https://github.com/altxno/sandbox",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PLpgSQL",
+   "topics": []
+  },
+  {
+   "name": "ardulixoino",
+   "url": "https://github.com/altxno/ardulixoino",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "projeto-integrador",
+   "url": "https://github.com/altxno/projeto-integrador",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ]
+}
