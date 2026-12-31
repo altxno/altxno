@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "login": "altxno",
+  "seed": "#2BB3C0",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "stack",
+    "about",
+    "projects",
+    "wave",
+    "buttons",
+    "stats",
+    "socials",
+    "streak"
+  ],
+  "hidden": [
+    "streak",
+    "socials",
+    "stats"
+  ],
+  "hero": {
+    "greeting": "Bem-vindo! Sou:",
+    "name": "Altino Avila",
+    "subtitle": "Estagiário de TI | Back-end | Dados",
+    "typing": true,
+    "avatarShape": "sunny",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "São Paulo, SP"
+      },
+      {
+        "icon": "work",
+        "label": "SP Prev."
+      },
+      {
+        "icon": "school",
+        "label": "ADS | SENAC"
+      }
+    ]
+  },
+  "about": {
+    "title": "Sobre mim",
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "Cursando o 3º semestre de Análise e Desenvolvimento de Sistemas"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Construindo um sistema de BI no estágio"
+      },
+      {
+        "icon": "globe",
+        "label": "Inglês B1"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Stack",
+    "groups": [
+      {
+        "title": "Tecnologias",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:polars",
+            "label": "Polars"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "Javascript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:sqlite",
+            "label": "SQLite"
+          },
+          {
+            "icon": "brand:angular",
+            "label": "Angular"
+          }
+        ]
+      },
+      {
+        "title": "Ferramentas",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "Github"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:claudecode",
+            "label": "IA"
+          },
+          {
+            "icon": "brand:libreoffice",
+            "label": "Microsoft Office"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "sandbox",
+      "projeto-integrador",
+      "stock-crud-javascript",
+      "inventory-crud-java",
+      "ardulixoino"
+    ],
+    "overrides": {
+      "stock-crud-javascript": {
+        "text": "CRUD em Javascript com API & PostgreSQL"
+      },
+      "sandbox": {
+        "text": "Estudos gerais | Faculdade",
+        "icon": "terminal"
+      },
+      "projeto-integrador": {
+        "text": "Projetos semestrais de aplicações completas em diferentes stacks"
+      },
+      "inventory-crud-java": {
+        "text": "CRUD na memória em Java \n"
+      },
+      "ardulixoino": {
+        "text": "Projeto de IoT de uma lixeira com abertura automática "
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Estrelas",
+    "contributions": "Contribuições esse ano",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last days",
+    "weekdays": "STQQSSD",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/altino-avila",
+        "style": "filled"
+      },
+      {
+        "icon": "terminal",
+        "label": "Repositórios",
+        "url": "https://github.com/altxno?tab=repositories",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:protonmail",
+        "label": "Contato",
+        "url": "mailto:altino.avila@proton.me",
+        "style": "tonal"
+      }
+    ]
+  }
+}
